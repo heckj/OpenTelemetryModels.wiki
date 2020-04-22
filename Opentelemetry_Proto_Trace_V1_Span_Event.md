@@ -1,0 +1,94 @@
+# Opentelemetry\_Proto\_Trace\_V1\_Span.Event
+
+Event is a time-stamped annotation of the span, consisting of user-supplied
+text description and key-value pairs.
+
+``` swift
+public struct Event
+```
+
+## Inheritance
+
+`SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
+
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+## Properties
+
+### `timeUnixNano`
+
+time\_unix\_nano is the time the event occurred.
+
+``` swift
+var timeUnixNano: UInt64
+```
+
+### `name`
+
+name of the event.
+This field is semantically required to be set to non-empty string.
+
+``` swift
+var name: String
+```
+
+### `attributes`
+
+attributes is a collection of attribute key/value pairs on the event.
+
+``` swift
+var attributes: [Opentelemetry_Proto_Common_V1_AttributeKeyValue]
+```
+
+### `droppedAttributesCount`
+
+dropped\_attributes\_count is the number of dropped attributes. If the value is 0,
+then no attributes were dropped.
+
+``` swift
+var droppedAttributesCount: UInt32
+```
+
+### `unknownFields`
+
+``` swift
+var unknownFields
+```
+
+### `protoMessageName`
+
+``` swift
+let protoMessageName: String
+```
+
+### `_protobuf_nameMap`
+
+``` swift
+let _protobuf_nameMap: SwiftProtobuf._NameMap
+```
+
+## Methods
+
+### `decodeMessage(decoder:)`
+
+``` swift
+public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws
+```
+
+### `traverse(visitor:)`
+
+``` swift
+public func traverse<V: SwiftProtobuf.Visitor>(visitor: inout V) throws
+```
+
+### `==(lhs:rhs:)`
+
+``` swift
+public static func ==(lhs: Opentelemetry_Proto_Trace_V1_Span.Event, rhs: Opentelemetry_Proto_Trace_V1_Span.Event) -> Bool
+```
