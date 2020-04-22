@@ -41,3 +41,9 @@ public typealias SpanLink = Opentelemetry_Proto_Trace_V1_Span.Link
 ``` swift
 public typealias SpanKind = Opentelemetry_Proto_Trace_V1_Span.SpanKind
 ```
+
+### `Attribute`
+
+``` swift
+public typealias Attribute = Opentelemetry_Proto_Common_V1_AttributeKeyValue
+```
