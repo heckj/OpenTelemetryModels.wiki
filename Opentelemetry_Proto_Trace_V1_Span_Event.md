@@ -13,6 +13,18 @@ public struct Event
 
 ## Initializers
 
+### `init(_:at:)`
+
+``` swift
+init(_ name: String, at: Date = Date())
+```
+
+### `init(_:at:attr:)`
+
+``` swift
+init(_ name: String, at: Date = Date(), attr: [OpenTelemetry.Attribute])
+```
+
 ### `init()`
 
 ``` swift
@@ -86,6 +98,30 @@ let _protobuf_nameMap: SwiftProtobuf._NameMap
 ```
 
 ## Methods
+
+### `setTag(_:_:)`
+
+``` swift
+mutating func setTag(_ tag: String, _ value: Double)
+```
+
+### `setTag(_:_:)`
+
+``` swift
+mutating func setTag(_ tag: String, _ value: Bool)
+```
+
+### `setTag(_:_:)`
+
+``` swift
+mutating func setTag(_ tag: String, _ value: Int)
+```
+
+### `setTag(_:_:)`
+
+``` swift
+mutating func setTag(_ tag: String, _ value: String)
+```
 
 ### `decodeMessage(decoder:)`
 
