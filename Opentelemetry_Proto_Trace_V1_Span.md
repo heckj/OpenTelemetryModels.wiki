@@ -26,6 +26,12 @@ The next available field id is 17.
 init(_ name: String, start: Date = Date(), kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind = .unspecified)
 ```
 
+### `init(_:span:fromParent:kind:start:attr:)`
+
+``` swift
+init(_ name: String, span: SpanID = SpanID(), fromParent: OpenTelemetry.Span? = nil, kind: OpenTelemetry.SpanKind = .unspecified, start: Date = Date(), attr: [OpenTelemetry.Attribute] = [])
+```
+
 ### `init()`
 
 ``` swift
@@ -263,22 +269,16 @@ func startDate() -> Date
 func endDate() -> Date?
 ```
 
-### `start(name:fromParent:kind:start:)`
+### `start(name:fromParent:kind:attr:)`
 
 ``` swift
-static func start(name: String, fromParent: Opentelemetry_Proto_Trace_V1_Span? = nil, kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind = .unspecified, start: Date = Date()) -> Opentelemetry_Proto_Trace_V1_Span
-```
-
-### `start(name:kind:start:)`
-
-``` swift
-static func start(name: String, kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind = .unspecified, start: Date = Date()) -> Opentelemetry_Proto_Trace_V1_Span
+static func start(name: String, fromParent: OpenTelemetry.Span? = nil, kind: OpenTelemetry.SpanKind = .unspecified, attr: [OpenTelemetry.Attribute] = []) -> OpenTelemetry.Span
 ```
 
 ### `createChildSpan(name:)`
 
 ``` swift
-func createChildSpan(name: String) -> Opentelemetry_Proto_Trace_V1_Span
+func createChildSpan(name: String) -> OpenTelemetry.Span
 ```
 
 ### `finish(end:)`
@@ -290,37 +290,37 @@ mutating func finish(end: Date = Date())
 ### `finish(end:withStatus:)`
 
 ``` swift
-mutating func finish(end: Date = Date(), withStatus: Opentelemetry_Proto_Trace_V1_Status)
+mutating func finish(end: Date = Date(), withStatus: OpenTelemetry.Status)
 ```
 
 ### `finish(end:withStatusCode:)`
 
 ``` swift
-mutating func finish(end: Date = Date(), withStatusCode: Opentelemetry_Proto_Trace_V1_Status.StatusCode)
+mutating func finish(end: Date = Date(), withStatusCode: OpenTelemetry.StatusCode)
 ```
 
-### `addTag(tag:value:)`
+### `setTag(_:_:)`
 
 ``` swift
-mutating func addTag(tag: String, value: Double)
+mutating func setTag(_ tag: String, _ value: Double)
 ```
 
-### `addTag(tag:value:)`
+### `setTag(_:_:)`
 
 ``` swift
-mutating func addTag(tag: String, value: Bool)
+mutating func setTag(_ tag: String, _ value: Bool)
 ```
 
-### `addTag(tag:value:)`
+### `setTag(_:_:)`
 
 ``` swift
-mutating func addTag(tag: String, value: Int)
+mutating func setTag(_ tag: String, _ value: Int)
 ```
 
-### `addTag(tag:value:)`
+### `setTag(_:_:)`
 
 ``` swift
-mutating func addTag(tag: String, value: String)
+mutating func setTag(_ tag: String, _ value: String)
 ```
 
 ### `addEvent(_:timestamp:)`
