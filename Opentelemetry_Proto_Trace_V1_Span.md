@@ -16,9 +16,15 @@ The next available field id is 17.
 
 ## Inheritance
 
-`SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
+`CustomDebugStringConvertible`, `CustomStringConvertible`, `SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
 
 ## Initializers
+
+### `init(_:start:kind:)`
+
+``` swift
+init(_ name: String, start: Date = Date(), kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind = .unspecified)
+```
 
 ### `init()`
 
@@ -27,6 +33,18 @@ public init()
 ```
 
 ## Properties
+
+### `description`
+
+``` swift
+var description: String
+```
+
+### `debugDescription`
+
+``` swift
+var debugDescription: String
+```
 
 ### `traceID`
 
@@ -233,12 +251,6 @@ let _protobuf_nameMap: SwiftProtobuf._NameMap
 
 ## Methods
 
-### `newEvent(_:timestamp:)`
-
-``` swift
-static func newEvent(_ name: String, timestamp: Date = Date()) -> Opentelemetry_Proto_Trace_V1_Span.Event
-```
-
 ### `startDate()`
 
 ``` swift
@@ -315,6 +327,12 @@ mutating func addTag(tag: String, value: String)
 
 ``` swift
 mutating func addEvent(_ name: String, timestamp: Date = Date())
+```
+
+### `addEvent(_:)`
+
+``` swift
+mutating func addEvent(_ evt: Event)
 ```
 
 ### `clearStatus()`

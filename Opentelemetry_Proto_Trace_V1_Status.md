@@ -13,6 +13,18 @@ public struct Opentelemetry_Proto_Trace_V1_Status
 
 ## Initializers
 
+### `init(code:message:)`
+
+``` swift
+init(code: Opentelemetry_Proto_Trace_V1_Status.StatusCode, message: String?)
+```
+
+### `init(_:withCode:)`
+
+``` swift
+init(_ message: String, withCode: Opentelemetry_Proto_Trace_V1_Status.StatusCode)
+```
+
 ### `init()`
 
 ``` swift
@@ -57,18 +69,6 @@ let _protobuf_nameMap: SwiftProtobuf._NameMap
 ```
 
 ## Methods
-
-### `statusFromCode(code:message:)`
-
-``` swift
-static func statusFromCode(code: Opentelemetry_Proto_Trace_V1_Status.StatusCode, message: String?) -> Opentelemetry_Proto_Trace_V1_Status
-```
-
-### `status(_:withCode:)`
-
-``` swift
-static func status(_ message: String, withCode: Opentelemetry_Proto_Trace_V1_Status.StatusCode) -> Opentelemetry_Proto_Trace_V1_Status
-```
 
 ### `decodeMessage(decoder:)`
 

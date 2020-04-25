@@ -9,7 +9,7 @@ public struct Event
 
 ## Inheritance
 
-`SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
+`CustomDebugStringConvertible`, `CustomStringConvertible`, `SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
 
 ## Initializers
 
@@ -20,6 +20,18 @@ public init()
 ```
 
 ## Properties
+
+### `description`
+
+``` swift
+var description: String
+```
+
+### `debugDescription`
+
+``` swift
+var debugDescription: String
+```
 
 ### `timeUnixNano`
 

@@ -9,9 +9,33 @@ public struct Opentelemetry_Proto_Common_V1_AttributeKeyValue
 
 ## Inheritance
 
-`SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
+`CustomDebugStringConvertible`, `CustomStringConvertible`, `SwiftProtobuf.Message`, `SwiftProtobuf._MessageImplementationBase`, `SwiftProtobuf._ProtoNameProviding`
 
 ## Initializers
+
+### `init(_:_:)`
+
+``` swift
+init(_ key: String, _ value: String)
+```
+
+### `init(_:_:)`
+
+``` swift
+init(_ key: String, _ value: Bool)
+```
+
+### `init(_:_:)`
+
+``` swift
+init(_ key: String, _ value: Double)
+```
+
+### `init(_:_:)`
+
+``` swift
+init(_ key: String, _ value: Int)
+```
 
 ### `init()`
 
@@ -20,6 +44,18 @@ public init()
 ```
 
 ## Properties
+
+### `description`
+
+``` swift
+var description: String
+```
+
+### `debugDescription`
+
+``` swift
+var debugDescription: String
+```
 
 ### `key`
 
@@ -80,30 +116,6 @@ let _protobuf_nameMap: SwiftProtobuf._NameMap
 ```
 
 ## Methods
-
-### `newAttribute(key:value:)`
-
-``` swift
-static func newAttribute(key: String, value: String) -> Opentelemetry_Proto_Common_V1_AttributeKeyValue
-```
-
-### `newAttribute(key:value:)`
-
-``` swift
-static func newAttribute(key: String, value: Bool) -> Opentelemetry_Proto_Common_V1_AttributeKeyValue
-```
-
-### `newAttribute(key:value:)`
-
-``` swift
-static func newAttribute(key: String, value: Double) -> Opentelemetry_Proto_Common_V1_AttributeKeyValue
-```
-
-### `newAttribute(key:value:)`
-
-``` swift
-static func newAttribute(key: String, value: Int) -> Opentelemetry_Proto_Common_V1_AttributeKeyValue
-```
 
 ### `decodeMessage(decoder:)`
 

@@ -6,30 +6,6 @@ public enum OpenTelemetry
 
 ## Nested Type Aliases
 
-### `Status`
-
-``` swift
-public typealias Status = Opentelemetry_Proto_Trace_V1_Status
-```
-
-### `StatusCode`
-
-``` swift
-public typealias StatusCode = Opentelemetry_Proto_Trace_V1_Status.StatusCode
-```
-
-### `Span`
-
-``` swift
-public typealias Span = Opentelemetry_Proto_Trace_V1_Span
-```
-
-### `Event`
-
-``` swift
-public typealias Event = Opentelemetry_Proto_Trace_V1_Span.Event
-```
-
 ### `SpanLink`
 
 ``` swift
@@ -45,5 +21,29 @@ public typealias SpanKind = Opentelemetry_Proto_Trace_V1_Span.SpanKind
 ### `Attribute`
 
 ``` swift
-public typealias Attribute = Opentelemetry_Proto_Common_V1_AttributeKeyValue
+typealias Attribute = Opentelemetry_Proto_Common_V1_AttributeKeyValue
+```
+
+### `Event`
+
+``` swift
+typealias Event = Opentelemetry_Proto_Trace_V1_Span.Event
+```
+
+### `Span`
+
+``` swift
+typealias Span = Opentelemetry_Proto_Trace_V1_Span
+```
+
+### `Status`
+
+``` swift
+typealias Status = Opentelemetry_Proto_Trace_V1_Status
+```
+
+### `StatusCode`
+
+``` swift
+typealias StatusCode = Opentelemetry_Proto_Trace_V1_Status.StatusCode
 ```
