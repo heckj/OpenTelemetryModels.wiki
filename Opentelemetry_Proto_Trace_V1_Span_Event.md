@@ -99,6 +99,12 @@ let _protobuf_nameMap: SwiftProtobuf._NameMap
 
 ## Methods
 
+### `timestamp()`
+
+``` swift
+func timestamp() -> Date
+```
+
 ### `setTag(_:_:)`
 
 ``` swift
