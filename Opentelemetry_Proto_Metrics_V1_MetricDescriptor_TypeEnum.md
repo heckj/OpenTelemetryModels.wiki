@@ -25,6 +25,20 @@ to zero and sets a new start time for the subsequent points.
 public typealias RawValue = Int
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: Int)
+```
+
 ## Enumeration Cases
 
 ### `unspecified`
@@ -114,20 +128,6 @@ case summary
 
 ``` swift
 case UNRECOGNIZED(: Int)
-```
-
-## Initializers
-
-### `init()`
-
-``` swift
-public init()
-```
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: Int)
 ```
 
 ## Properties

@@ -8,8 +8,6 @@ public struct Opentelemetry_Proto_Metrics_V1_Metric
 
 The data model and relation between entities is shown in the diagram below.
 
------
-
 DataPoint is a value of specific type corresponding to a given moment in
 time. Each DataPoint is timestamped.
 
@@ -79,6 +77,12 @@ var summaryDataPoints: [Opentelemetry_Proto_Metrics_V1_SummaryDataPoint]
 
 ``` swift
 var unknownFields
+```
+
+### `_metricDescriptor`
+
+``` swift
+var _metricDescriptor: Opentelemetry_Proto_Metrics_V1_MetricDescriptor?
 ```
 
 ### `protoMessageName`

@@ -243,6 +243,12 @@ var hasStatus: Bool
 var unknownFields
 ```
 
+### `_status`
+
+``` swift
+var _status: Opentelemetry_Proto_Trace_V1_Status?
+```
+
 ### `protoMessageName`
 
 ``` swift

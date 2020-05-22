@@ -30,6 +30,12 @@ public init?(from data: Data)
 let DataSize
 ```
 
+### `rng`
+
+``` swift
+var rng
+```
+
 ### `description`
 
 ``` swift

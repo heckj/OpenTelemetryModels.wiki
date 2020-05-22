@@ -19,6 +19,20 @@ public enum StatusCode
 public typealias RawValue = Int
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: Int)
+```
+
 ## Enumeration Cases
 
 ### `ok`
@@ -127,20 +141,6 @@ case unauthenticated
 
 ``` swift
 case UNRECOGNIZED(: Int)
-```
-
-## Initializers
-
-### `init()`
-
-``` swift
-public init()
-```
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: Int)
 ```
 
 ## Properties

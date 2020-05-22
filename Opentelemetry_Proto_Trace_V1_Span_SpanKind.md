@@ -19,6 +19,20 @@ public enum SpanKind
 public typealias RawValue = Int
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: Int)
+```
+
 ## Enumeration Cases
 
 ### `unspecified`
@@ -81,20 +95,6 @@ case consumer
 
 ``` swift
 case UNRECOGNIZED(: Int)
-```
-
-## Initializers
-
-### `init()`
-
-``` swift
-public init()
-```
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: Int)
 ```
 
 ## Properties

@@ -51,6 +51,12 @@ var instrumentationLibrarySpans: [Opentelemetry_Proto_Trace_V1_InstrumentationLi
 var unknownFields
 ```
 
+### `_resource`
+
+``` swift
+var _resource: Opentelemetry_Proto_Resource_V1_Resource?
+```
+
 ### `protoMessageName`
 
 ``` swift

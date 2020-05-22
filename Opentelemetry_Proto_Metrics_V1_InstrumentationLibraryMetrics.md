@@ -51,6 +51,12 @@ var metrics: [Opentelemetry_Proto_Metrics_V1_Metric]
 var unknownFields
 ```
 
+### `_instrumentationLibrary`
+
+``` swift
+var _instrumentationLibrary: Opentelemetry_Proto_Common_V1_InstrumentationLibrary?
+```
+
 ### `protoMessageName`
 
 ``` swift

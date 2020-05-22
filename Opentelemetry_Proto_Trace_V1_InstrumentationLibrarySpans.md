@@ -51,6 +51,12 @@ var spans: [Opentelemetry_Proto_Trace_V1_Span]
 var unknownFields
 ```
 
+### `_instrumentationLibrary`
+
+``` swift
+var _instrumentationLibrary: Opentelemetry_Proto_Common_V1_InstrumentationLibrary?
+```
+
 ### `protoMessageName`
 
 ``` swift

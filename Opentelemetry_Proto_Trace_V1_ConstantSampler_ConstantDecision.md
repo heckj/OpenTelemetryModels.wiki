@@ -18,6 +18,20 @@ public enum ConstantDecision
 public typealias RawValue = Int
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: Int)
+```
+
 ## Enumeration Cases
 
 ### `alwaysOff`
@@ -42,20 +56,6 @@ case alwaysParent
 
 ``` swift
 case UNRECOGNIZED(: Int)
-```
-
-## Initializers
-
-### `init()`
-
-``` swift
-public init()
-```
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: Int)
 ```
 
 ## Properties

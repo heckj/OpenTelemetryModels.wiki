@@ -51,6 +51,12 @@ var hasExemplar: Bool
 var unknownFields
 ```
 
+### `_exemplar`
+
+``` swift
+var _exemplar: Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.Bucket.Exemplar?
+```
+
 ### `protoMessageName`
 
 ``` swift

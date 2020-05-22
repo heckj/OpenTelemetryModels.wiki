@@ -18,6 +18,20 @@ public enum ValueType
 public typealias RawValue = Int
 ```
 
+## Initializers
+
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init?(rawValue:)`
+
+``` swift
+public init?(rawValue: Int)
+```
+
 ## Enumeration Cases
 
 ### `string`
@@ -48,20 +62,6 @@ case bool
 
 ``` swift
 case UNRECOGNIZED(: Int)
-```
-
-## Initializers
-
-### `init()`
-
-``` swift
-public init()
-```
-
-### `init?(rawValue:)`
-
-``` swift
-public init?(rawValue: Int)
 ```
 
 ## Properties
