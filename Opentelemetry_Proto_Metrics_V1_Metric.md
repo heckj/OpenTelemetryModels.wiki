@@ -8,6 +8,47 @@ public struct Opentelemetry_Proto_Metrics_V1_Metric
 
 The data model and relation between entities is shown in the diagram below.
 
+  - Metric is composed of a MetricDescriptor and a list of data points.
+
+  - MetricDescriptor contains a list of label keys (shown horizontally).
+
+  - Data is a list of DataPoints (shown vertically).
+
+  - DataPoint contains a list of label values and a value.
+    
+    Metric
+    \+----------+         +------------------------+
+    |descriptor|--------\>| MetricDescriptor       |
+    |          |         |+-----+-----+   +-----+ |
+    |          |         ||label|label|...|label| |
+    |      data|--+      ||key1 |key2 |   |keyN | |
+    \+----------+  |      |+-----+-----+   +-----+ |
+    |      +------------------------+
+    |
+    |      +---------------------------+
+    |      |DataPoint 1                |
+    v      |+------+------+   +------+ |
+    \+-----+   ||label |label |...|label | |
+    |  1  |--\>||value1|value2|...|valueN| |
+    \+-----+   |+------+------+   +------+ |
+    |  .  |   |+-----+                    |
+    |  .  |   ||value|                    |
+    |  .  |   |+-----+                    |
+    |  .  |   +---------------------------+
+    |  .  |                   .
+    |  .  |                   .
+    |  .  |                   .
+    |  .  |   +---------------------------+
+    |  .  |   |DataPoint M                |
+    \+-----+   |+------+------+   +------+ |
+    |  M  |--\>||label |label |...|label | |
+    \+-----+   ||value1|value2|...|valueN| |
+    |+------+------+   +------+ |
+    |+-----+                    |
+    ||value|                    |
+    |+-----+                    |
+    \+---------------------------+
+
 DataPoint is a value of specific type corresponding to a given moment in
 time. Each DataPoint is timestamped.
 
@@ -52,25 +93,25 @@ following fields is used for the data, depending on the type of the metric defin
 by MetricDescriptor.type field.
 
 ``` swift
-var int64DataPoints: [Opentelemetry_Proto_Metrics_V1_Int64DataPoint]
+var int64DataPoints: [Opentelemetry_Proto_Metrics_V1_Int64DataPoint] = []
 ```
 
 ### `doubleDataPoints`
 
 ``` swift
-var doubleDataPoints: [Opentelemetry_Proto_Metrics_V1_DoubleDataPoint]
+var doubleDataPoints: [Opentelemetry_Proto_Metrics_V1_DoubleDataPoint] = []
 ```
 
 ### `histogramDataPoints`
 
 ``` swift
-var histogramDataPoints: [Opentelemetry_Proto_Metrics_V1_HistogramDataPoint]
+var histogramDataPoints: [Opentelemetry_Proto_Metrics_V1_HistogramDataPoint] = []
 ```
 
 ### `summaryDataPoints`
 
 ``` swift
-var summaryDataPoints: [Opentelemetry_Proto_Metrics_V1_SummaryDataPoint]
+var summaryDataPoints: [Opentelemetry_Proto_Metrics_V1_SummaryDataPoint] = []
 ```
 
 ### `unknownFields`
@@ -79,22 +120,22 @@ var summaryDataPoints: [Opentelemetry_Proto_Metrics_V1_SummaryDataPoint]
 var unknownFields
 ```
 
-### `_metricDescriptor`
-
-``` swift
-var _metricDescriptor: Opentelemetry_Proto_Metrics_V1_MetricDescriptor?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".Metric"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "metric_descriptor"),
+    2: .standard(proto: "int64_data_points"),
+    3: .standard(proto: "double_data_points"),
+    4: .standard(proto: "histogram_data_points"),
+    5: .standard(proto: "summary_data_points"),
+  ]
 ```
 
 ## Methods

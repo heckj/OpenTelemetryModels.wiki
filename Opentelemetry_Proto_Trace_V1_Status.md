@@ -39,7 +39,7 @@ The status code. This is optional field. It is safe to assume 0 (OK)
 when not set.
 
 ``` swift
-var code: Opentelemetry_Proto_Trace_V1_Status.StatusCode
+var code: Opentelemetry_Proto_Trace_V1_Status.StatusCode = .ok
 ```
 
 ### `message`
@@ -59,13 +59,16 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".Status"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "code"),
+    2: .same(proto: "message"),
+  ]
 ```
 
 ## Methods

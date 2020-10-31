@@ -29,7 +29,7 @@ A unique identifier of a trace that this linked span is part of. The ID is a
 16-byte array.
 
 ``` swift
-var traceID: Data
+var traceID: Data = SwiftProtobuf.Internal.emptyData
 ```
 
 ### `spanID`
@@ -37,7 +37,7 @@ var traceID: Data
 A unique identifier for the linked span. The ID is an 8-byte array.
 
 ``` swift
-var spanID: Data
+var spanID: Data = SwiftProtobuf.Internal.emptyData
 ```
 
 ### `traceState`
@@ -53,7 +53,7 @@ var traceState: String
 attributes is a collection of attribute key/value pairs on the link.
 
 ``` swift
-var attributes: [Opentelemetry_Proto_Common_V1_AttributeKeyValue]
+var attributes: [Opentelemetry_Proto_Common_V1_AttributeKeyValue] = []
 ```
 
 ### `droppedAttributesCount`
@@ -62,7 +62,7 @@ dropped\_attributes\_count is the number of dropped attributes. If the value is 
 then no attributes were dropped.
 
 ``` swift
-var droppedAttributesCount: UInt32
+var droppedAttributesCount: UInt32 = 0
 ```
 
 ### `unknownFields`
@@ -74,13 +74,19 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = Opentelemetry_Proto_Trace_V1_Span.protoMessageName + ".Link"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "trace_id"),
+    2: .standard(proto: "span_id"),
+    3: .standard(proto: "trace_state"),
+    4: .same(proto: "attributes"),
+    5: .standard(proto: "dropped_attributes_count"),
+  ]
 ```
 
 ## Methods

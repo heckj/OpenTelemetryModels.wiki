@@ -145,7 +145,16 @@ var rawValue: Int
 <dd>
 
 ``` swift
-var allCases: [Opentelemetry_Proto_Metrics_V1_MetricDescriptor.TypeEnum]
+var allCases: [Opentelemetry_Proto_Metrics_V1_MetricDescriptor.TypeEnum] = [
+    .unspecified,
+    .gaugeInt64,
+    .gaugeDouble,
+    .gaugeHistogram,
+    .counterInt64,
+    .counterDouble,
+    .cumulativeHistogram,
+    .summary,
+  ]
 ```
 
 </dd>
@@ -154,5 +163,14 @@ var allCases: [Opentelemetry_Proto_Metrics_V1_MetricDescriptor.TypeEnum]
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "UNSPECIFIED"),
+    1: .same(proto: "GAUGE_INT64"),
+    2: .same(proto: "GAUGE_DOUBLE"),
+    3: .same(proto: "GAUGE_HISTOGRAM"),
+    4: .same(proto: "COUNTER_INT64"),
+    5: .same(proto: "COUNTER_DOUBLE"),
+    6: .same(proto: "CUMULATIVE_HISTOGRAM"),
+    7: .same(proto: "SUMMARY"),
+  ]
 ```

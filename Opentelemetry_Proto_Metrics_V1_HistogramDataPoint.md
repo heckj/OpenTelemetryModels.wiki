@@ -27,7 +27,7 @@ public init()
 The set of labels that uniquely identify this timeseries.
 
 ``` swift
-var labels: [Opentelemetry_Proto_Common_V1_StringKeyValue]
+var labels: [Opentelemetry_Proto_Common_V1_StringKeyValue] = []
 ```
 
 ### `startTimeUnixNano`
@@ -35,7 +35,7 @@ var labels: [Opentelemetry_Proto_Common_V1_StringKeyValue]
 start\_time\_unix\_nano is the time when the cumulative value was reset to zero.
 
 ``` swift
-var startTimeUnixNano: UInt64
+var startTimeUnixNano: UInt64 = 0
 ```
 
 The cumulative value is over the time interval (start\_time\_unix\_nano, time\_unix\_nano\].
@@ -48,10 +48,10 @@ Note: this field is always unspecified and ignored if MetricDescriptor.type==GAU
 ### `timeUnixNano`
 
 time\_unix\_nano is the moment when this value was recorded.
-Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+Value is UNIX Epoch time in nanoseconds since 00:​00:​00 UTC on 1 January 1970.
 
 ``` swift
-var timeUnixNano: UInt64
+var timeUnixNano: UInt64 = 0
 ```
 
 ### `count`
@@ -60,7 +60,7 @@ count is the number of values in the population. Must be non-negative. This valu
 must be equal to the sum of the "count" fields in buckets if a histogram is provided.
 
 ``` swift
-var count: UInt64
+var count: UInt64 = 0
 ```
 
 ### `sum`
@@ -70,7 +70,7 @@ must be zero. This value must be equal to the sum of the "sum" fields in buckets
 a histogram is provided.
 
 ``` swift
-var sum: Double
+var sum: Double = 0
 ```
 
 ### `buckets`
@@ -78,7 +78,7 @@ var sum: Double
 buckets is an optional field contains the values of histogram for each bucket.
 
 ``` swift
-var buckets: [Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.Bucket]
+var buckets: [Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.Bucket] = []
 ```
 
 The sum of the values in the buckets "count" field must equal the value in the count field.
@@ -96,7 +96,7 @@ explicit\_bounds specifies buckets with explicitly defined bounds for values.
 The bucket boundaries are described by "bounds" field.
 
 ``` swift
-var explicitBounds: [Double]
+var explicitBounds: [Double] = []
 ```
 
 This defines size(bounds) + 1 (= N) buckets. The boundaries for bucket
@@ -120,13 +120,21 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".HistogramDataPoint"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "labels"),
+    2: .standard(proto: "start_time_unix_nano"),
+    3: .standard(proto: "time_unix_nano"),
+    4: .same(proto: "count"),
+    5: .same(proto: "sum"),
+    6: .same(proto: "buckets"),
+    7: .standard(proto: "explicit_bounds"),
+  ]
 ```
 
 ## Methods

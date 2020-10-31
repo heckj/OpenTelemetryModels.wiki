@@ -8,6 +8,10 @@ public struct ValueAtPercentile
 
 To record Min and Max values following conventions are used:
 
+  - The 100th percentile is equivalent to the maximum value observed.
+
+  - The 0th percentile is equivalent to the minimum value observed.
+
 See the following issue for more context:
 https://github.com/open-telemetry/opentelemetry-proto/issues/125
 
@@ -31,7 +35,7 @@ The percentile of a distribution. Must be in the interval
 \[0.0, 100.0\].
 
 ``` swift
-var percentile: Double
+var percentile: Double = 0
 ```
 
 ### `value`
@@ -39,7 +43,7 @@ var percentile: Double
 The value at the given percentile of a distribution.
 
 ``` swift
-var value: Double
+var value: Double = 0
 ```
 
 ### `unknownFields`
@@ -51,13 +55,16 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = Opentelemetry_Proto_Metrics_V1_SummaryDataPoint.protoMessageName + ".ValueAtPercentile"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "percentile"),
+    2: .same(proto: "value"),
+  ]
 ```
 
 ## Methods

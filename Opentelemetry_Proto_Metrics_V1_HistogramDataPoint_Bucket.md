@@ -26,7 +26,7 @@ The number of values in each bucket of the histogram, as described by
 bucket\_options.
 
 ``` swift
-var count: UInt64
+var count: UInt64 = 0
 ```
 
 ### `exemplar`
@@ -51,22 +51,19 @@ var hasExemplar: Bool
 var unknownFields
 ```
 
-### `_exemplar`
-
-``` swift
-var _exemplar: Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.Bucket.Exemplar?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.protoMessageName + ".Bucket"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "count"),
+    2: .same(proto: "exemplar"),
+  ]
 ```
 
 ## Methods

@@ -79,7 +79,12 @@ var rawValue: Int
 <dd>
 
 ``` swift
-var allCases: [Opentelemetry_Proto_Common_V1_AttributeKeyValue.ValueType]
+var allCases: [Opentelemetry_Proto_Common_V1_AttributeKeyValue.ValueType] = [
+    .string,
+    .int,
+    .double,
+    .bool,
+  ]
 ```
 
 </dd>
@@ -88,5 +93,10 @@ var allCases: [Opentelemetry_Proto_Common_V1_AttributeKeyValue.ValueType]
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "STRING"),
+    1: .same(proto: "INT"),
+    2: .same(proto: "DOUBLE"),
+    3: .same(proto: "BOOL"),
+  ]
 ```

@@ -39,7 +39,7 @@ var description_p: String
 ### `unit`
 
 unit in which the metric value is reported. Follows the format
-described by http://unitsofmeasure.org/ucum.html.
+described by http:​//unitsofmeasure.org/ucum.html.
 
 ``` swift
 var unit: String
@@ -48,7 +48,7 @@ var unit: String
 ### `type`
 
 ``` swift
-var type: Opentelemetry_Proto_Metrics_V1_MetricDescriptor.TypeEnum
+var type: Opentelemetry_Proto_Metrics_V1_MetricDescriptor.TypeEnum = .unspecified
 ```
 
 ### `labels`
@@ -57,7 +57,7 @@ The set of labels associated with the metric descriptor. Labels in this list app
 all data points.
 
 ``` swift
-var labels: [Opentelemetry_Proto_Common_V1_StringKeyValue]
+var labels: [Opentelemetry_Proto_Common_V1_StringKeyValue] = []
 ```
 
 ### `unknownFields`
@@ -69,13 +69,19 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".MetricDescriptor"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "name"),
+    2: .same(proto: "description"),
+    3: .same(proto: "unit"),
+    4: .same(proto: "type"),
+    5: .same(proto: "labels"),
+  ]
 ```
 
 ## Methods

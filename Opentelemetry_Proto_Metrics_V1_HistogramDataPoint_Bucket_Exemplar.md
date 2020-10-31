@@ -29,16 +29,16 @@ If bucket\_options define bounds for this bucket then this value must be within
 the defined bounds.
 
 ``` swift
-var value: Double
+var value: Double = 0
 ```
 
 ### `timeUnixNano`
 
 time\_unix\_nano is the moment when this exemplar was recorded.
-Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+Value is UNIX Epoch time in nanoseconds since 00:​00:​00 UTC on 1 January 1970.
 
 ``` swift
-var timeUnixNano: UInt64
+var timeUnixNano: UInt64 = 0
 ```
 
 ### `attachments`
@@ -47,7 +47,7 @@ exemplar\_attachments are contextual information about the example value.
 Keys in this list must be unique.
 
 ``` swift
-var attachments: [Opentelemetry_Proto_Common_V1_StringKeyValue]
+var attachments: [Opentelemetry_Proto_Common_V1_StringKeyValue] = []
 ```
 
 ### `unknownFields`
@@ -59,13 +59,17 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = Opentelemetry_Proto_Metrics_V1_HistogramDataPoint.Bucket.protoMessageName + ".Exemplar"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "value"),
+    2: .standard(proto: "time_unix_nano"),
+    3: .same(proto: "attachments"),
+  ]
 ```
 
 ## Methods

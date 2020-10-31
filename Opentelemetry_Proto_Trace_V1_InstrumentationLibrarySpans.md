@@ -42,7 +42,7 @@ var hasInstrumentationLibrary: Bool
 A list of Spans that originate from an instrumentation library.
 
 ``` swift
-var spans: [Opentelemetry_Proto_Trace_V1_Span]
+var spans: [Opentelemetry_Proto_Trace_V1_Span] = []
 ```
 
 ### `unknownFields`
@@ -51,22 +51,19 @@ var spans: [Opentelemetry_Proto_Trace_V1_Span]
 var unknownFields
 ```
 
-### `_instrumentationLibrary`
-
-``` swift
-var _instrumentationLibrary: Opentelemetry_Proto_Common_V1_InstrumentationLibrary?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".InstrumentationLibrarySpans"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "instrumentation_library"),
+    2: .same(proto: "spans"),
+  ]
 ```
 
 ## Methods

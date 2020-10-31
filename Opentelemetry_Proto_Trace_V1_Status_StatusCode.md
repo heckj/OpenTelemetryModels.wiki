@@ -1,7 +1,7 @@
 # Opentelemetry\_Proto\_Trace\_V1\_Status.StatusCode
 
 StatusCode mirrors the codes defined at
-https://github.com/open-telemetry/opentelemetry-specification/blob/master/specification/api-tracing.md\#statuscanonicalcode
+https:​//github.com/open-telemetry/opentelemetry-specification/blob/master/specification/api-tracing.md\#statuscanonicalcode
 
 ``` swift
 public enum StatusCode
@@ -158,7 +158,25 @@ var rawValue: Int
 <dd>
 
 ``` swift
-var allCases: [Opentelemetry_Proto_Trace_V1_Status.StatusCode]
+var allCases: [Opentelemetry_Proto_Trace_V1_Status.StatusCode] = [
+    .ok,
+    .cancelled,
+    .unknownError,
+    .invalidArgument,
+    .deadlineExceeded,
+    .notFound,
+    .alreadyExists,
+    .permissionDenied,
+    .resourceExhausted,
+    .failedPrecondition,
+    .aborted,
+    .outOfRange,
+    .unimplemented,
+    .internalError,
+    .unavailable,
+    .dataLoss,
+    .unauthenticated,
+  ]
 ```
 
 </dd>
@@ -167,5 +185,23 @@ var allCases: [Opentelemetry_Proto_Trace_V1_Status.StatusCode]
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "Ok"),
+    1: .same(proto: "Cancelled"),
+    2: .same(proto: "UnknownError"),
+    3: .same(proto: "InvalidArgument"),
+    4: .same(proto: "DeadlineExceeded"),
+    5: .same(proto: "NotFound"),
+    6: .same(proto: "AlreadyExists"),
+    7: .same(proto: "PermissionDenied"),
+    8: .same(proto: "ResourceExhausted"),
+    9: .same(proto: "FailedPrecondition"),
+    10: .same(proto: "Aborted"),
+    11: .same(proto: "OutOfRange"),
+    12: .same(proto: "Unimplemented"),
+    13: .same(proto: "InternalError"),
+    14: .same(proto: "Unavailable"),
+    15: .same(proto: "DataLoss"),
+    16: .same(proto: "Unauthenticated"),
+  ]
 ```

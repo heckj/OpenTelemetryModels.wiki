@@ -59,7 +59,7 @@ the same `trace_id`. The ID is a 16-byte array. An ID with all zeroes
 is considered invalid.
 
 ``` swift
-var traceID: Data
+var traceID: Data = SwiftProtobuf.Internal.emptyData
 ```
 
 This field is semantically required. Receiver should generate new
@@ -74,7 +74,7 @@ is created. The ID is an 8-byte array. An ID with all zeroes is considered
 invalid.
 
 ``` swift
-var spanID: Data
+var spanID: Data = SwiftProtobuf.Internal.emptyData
 ```
 
 This field is semantically required. Receiver should generate new
@@ -85,8 +85,8 @@ This field is required.
 ### `traceState`
 
 trace\_state conveys information about request position in multiple distributed tracing graphs.
-It is a trace\_state in w3c-trace-context format: https://www.w3.org/TR/trace-context/\#tracestate-header
-See also https://github.com/w3c/distributed-tracing for more details about this field.
+It is a trace\_state in w3c-trace-context format:​ https:​//www.w3.org/TR/trace-context/\#tracestate-header
+See also https:​//github.com/w3c/distributed-tracing for more details about this field.
 
 ``` swift
 var traceState: String
@@ -98,7 +98,7 @@ The `span_id` of this span's parent span. If this is a root span, then this
 field must be empty. The ID is an 8-byte array.
 
 ``` swift
-var parentSpanID: Data
+var parentSpanID: Data = SwiftProtobuf.Internal.emptyData
 ```
 
 ### `name`
@@ -128,7 +128,7 @@ two spans with the same name may be distinguished using `CLIENT` (caller)
 and `SERVER` (callee) to identify queueing latency associated with the span.
 
 ``` swift
-var kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind
+var kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind = .unspecified
 ```
 
 ### `startTimeUnixNano`
@@ -136,10 +136,10 @@ var kind: Opentelemetry_Proto_Trace_V1_Span.SpanKind
 start\_time\_unix\_nano is the start time of the span. On the client side, this is the time
 kept by the local machine where the span execution starts. On the server side, this
 is the time when the server's application handler starts running.
-Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+Value is UNIX Epoch time in nanoseconds since 00:​00:​00 UTC on 1 January 1970.
 
 ``` swift
-var startTimeUnixNano: UInt64
+var startTimeUnixNano: UInt64 = 0
 ```
 
 This field is semantically required and it is expected that end\_time \>= start\_time.
@@ -149,10 +149,10 @@ This field is semantically required and it is expected that end\_time \>= start\
 end\_time\_unix\_nano is the end time of the span. On the client side, this is the time
 kept by the local machine where the span execution ends. On the server side, this
 is the time when the server application handler stops running.
-Value is UNIX Epoch time in nanoseconds since 00:00:00 UTC on 1 January 1970.
+Value is UNIX Epoch time in nanoseconds since 00:​00:​00 UTC on 1 January 1970.
 
 ``` swift
-var endTimeUnixNano: UInt64
+var endTimeUnixNano: UInt64 = 0
 ```
 
 This field is semantically required and it is expected that end\_time \>= start\_time.
@@ -161,10 +161,10 @@ This field is semantically required and it is expected that end\_time \>= start\
 
 attributes is a collection of key/value pairs. The value can be a string,
 an integer, a double or the Boolean values `true` or `false`. Note, global attributes
-like server name can be set using the resource API. Examples of attributes:
+like server name can be set using the resource API. Examples of attributes:​
 
 ``` swift
-var attributes: [Opentelemetry_Proto_Common_V1_AttributeKeyValue]
+var attributes: [Opentelemetry_Proto_Common_V1_AttributeKeyValue] = []
 ```
 
 ``` 
@@ -181,7 +181,7 @@ can be discarded because their keys are too long or because there are too many
 attributes. If this value is 0, then no attributes were dropped.
 
 ``` swift
-var droppedAttributesCount: UInt32
+var droppedAttributesCount: UInt32 = 0
 ```
 
 ### `events`
@@ -189,7 +189,7 @@ var droppedAttributesCount: UInt32
 events is a collection of Event items.
 
 ``` swift
-var events: [Opentelemetry_Proto_Trace_V1_Span.Event]
+var events: [Opentelemetry_Proto_Trace_V1_Span.Event] = []
 ```
 
 ### `droppedEventsCount`
@@ -198,7 +198,7 @@ dropped\_events\_count is the number of dropped events. If the value is 0, then 
 events were dropped.
 
 ``` swift
-var droppedEventsCount: UInt32
+var droppedEventsCount: UInt32 = 0
 ```
 
 ### `links`
@@ -207,7 +207,7 @@ links is a collection of Links, which are references from this span to a span
 in the same or different trace.
 
 ``` swift
-var links: [Opentelemetry_Proto_Trace_V1_Span.Link]
+var links: [Opentelemetry_Proto_Trace_V1_Span.Link] = []
 ```
 
 ### `droppedLinksCount`
@@ -216,7 +216,7 @@ dropped\_links\_count is the number of dropped links after the maximum size was
 enforced. If this value is 0, then no links were dropped.
 
 ``` swift
-var droppedLinksCount: UInt32
+var droppedLinksCount: UInt32 = 0
 ```
 
 ### `status`
@@ -243,22 +243,32 @@ var hasStatus: Bool
 var unknownFields
 ```
 
-### `_status`
-
-``` swift
-var _status: Opentelemetry_Proto_Trace_V1_Status?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".Span"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "trace_id"),
+    2: .standard(proto: "span_id"),
+    3: .standard(proto: "trace_state"),
+    4: .standard(proto: "parent_span_id"),
+    5: .same(proto: "name"),
+    6: .same(proto: "kind"),
+    7: .standard(proto: "start_time_unix_nano"),
+    8: .standard(proto: "end_time_unix_nano"),
+    9: .same(proto: "attributes"),
+    10: .standard(proto: "dropped_attributes_count"),
+    11: .same(proto: "events"),
+    12: .standard(proto: "dropped_events_count"),
+    13: .same(proto: "links"),
+    14: .standard(proto: "dropped_links_count"),
+    15: .same(proto: "status"),
+  ]
 ```
 
 ## Methods

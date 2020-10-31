@@ -26,7 +26,7 @@ public init()
 The global default sampler used to make decisions on span sampling.
 
 ``` swift
-var sampler: Opentelemetry_Proto_Trace_V1_TraceConfig.OneOf_Sampler?
+var sampler: Opentelemetry_Proto_Trace_V1_TraceConfig.OneOf_Sampler? = nil
 ```
 
 ### `constantSampler`
@@ -52,7 +52,7 @@ var rateLimitingSampler: Opentelemetry_Proto_Trace_V1_RateLimitingSampler
 The global default max number of attributes per span.
 
 ``` swift
-var maxNumberOfAttributes: Int64
+var maxNumberOfAttributes: Int64 = 0
 ```
 
 ### `maxNumberOfTimedEvents`
@@ -60,7 +60,7 @@ var maxNumberOfAttributes: Int64
 The global default max number of annotation events per span.
 
 ``` swift
-var maxNumberOfTimedEvents: Int64
+var maxNumberOfTimedEvents: Int64 = 0
 ```
 
 ### `maxNumberOfAttributesPerTimedEvent`
@@ -68,7 +68,7 @@ var maxNumberOfTimedEvents: Int64
 The global default max number of attributes per timed event.
 
 ``` swift
-var maxNumberOfAttributesPerTimedEvent: Int64
+var maxNumberOfAttributesPerTimedEvent: Int64 = 0
 ```
 
 ### `maxNumberOfLinks`
@@ -76,7 +76,7 @@ var maxNumberOfAttributesPerTimedEvent: Int64
 The global default max number of link entries per span.
 
 ``` swift
-var maxNumberOfLinks: Int64
+var maxNumberOfLinks: Int64 = 0
 ```
 
 ### `maxNumberOfAttributesPerLink`
@@ -84,7 +84,7 @@ var maxNumberOfLinks: Int64
 The global default max number of attributes per span.
 
 ``` swift
-var maxNumberOfAttributesPerLink: Int64
+var maxNumberOfAttributesPerLink: Int64 = 0
 ```
 
 ### `unknownFields`
@@ -96,13 +96,22 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".TraceConfig"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "constant_sampler"),
+    2: .standard(proto: "probability_sampler"),
+    3: .standard(proto: "rate_limiting_sampler"),
+    4: .standard(proto: "max_number_of_attributes"),
+    5: .standard(proto: "max_number_of_timed_events"),
+    6: .standard(proto: "max_number_of_attributes_per_timed_event"),
+    7: .standard(proto: "max_number_of_links"),
+    8: .standard(proto: "max_number_of_attributes_per_link"),
+  ]
 ```
 
 ## Methods

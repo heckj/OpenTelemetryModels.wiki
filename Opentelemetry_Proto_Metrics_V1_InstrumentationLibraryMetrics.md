@@ -42,7 +42,7 @@ var hasInstrumentationLibrary: Bool
 A list of metrics that originate from an instrumentation library.
 
 ``` swift
-var metrics: [Opentelemetry_Proto_Metrics_V1_Metric]
+var metrics: [Opentelemetry_Proto_Metrics_V1_Metric] = []
 ```
 
 ### `unknownFields`
@@ -51,22 +51,19 @@ var metrics: [Opentelemetry_Proto_Metrics_V1_Metric]
 var unknownFields
 ```
 
-### `_instrumentationLibrary`
-
-``` swift
-var _instrumentationLibrary: Opentelemetry_Proto_Common_V1_InstrumentationLibrary?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".InstrumentationLibraryMetrics"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "instrumentation_library"),
+    2: .same(proto: "metrics"),
+  ]
 ```
 
 ## Methods

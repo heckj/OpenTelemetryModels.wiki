@@ -1,10 +1,16 @@
 # Opentelemetry\_Proto\_Trace\_V1\_ConstantSampler.ConstantDecision
 
-How spans should be sampled:
+How spans should be sampled:​
 
 ``` swift
 public enum ConstantDecision
 ```
+
+  - Always off
+
+  - Always on
+
+  - Always follow the parent Span's decision (off if no parent).
 
 ## Inheritance
 
@@ -73,7 +79,11 @@ var rawValue: Int
 <dd>
 
 ``` swift
-var allCases: [Opentelemetry_Proto_Trace_V1_ConstantSampler.ConstantDecision]
+var allCases: [Opentelemetry_Proto_Trace_V1_ConstantSampler.ConstantDecision] = [
+    .alwaysOff,
+    .alwaysOn,
+    .alwaysParent,
+  ]
 ```
 
 </dd>
@@ -82,5 +92,9 @@ var allCases: [Opentelemetry_Proto_Trace_V1_ConstantSampler.ConstantDecision]
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "ALWAYS_OFF"),
+    1: .same(proto: "ALWAYS_ON"),
+    2: .same(proto: "ALWAYS_PARENT"),
+  ]
 ```

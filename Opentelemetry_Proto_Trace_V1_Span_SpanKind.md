@@ -112,7 +112,14 @@ var rawValue: Int
 <dd>
 
 ``` swift
-var allCases: [Opentelemetry_Proto_Trace_V1_Span.SpanKind]
+var allCases: [Opentelemetry_Proto_Trace_V1_Span.SpanKind] = [
+    .unspecified,
+    .internal,
+    .server,
+    .client,
+    .producer,
+    .consumer,
+  ]
 ```
 
 </dd>
@@ -121,5 +128,12 @@ var allCases: [Opentelemetry_Proto_Trace_V1_Span.SpanKind]
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "SPAN_KIND_UNSPECIFIED"),
+    1: .same(proto: "INTERNAL"),
+    2: .same(proto: "SERVER"),
+    3: .same(proto: "CLIENT"),
+    4: .same(proto: "PRODUCER"),
+    5: .same(proto: "CONSUMER"),
+  ]
 ```

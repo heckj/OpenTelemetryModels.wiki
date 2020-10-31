@@ -26,7 +26,7 @@ public init()
 The desired probability of sampling. Must be within \[0.0, 1.0\].
 
 ``` swift
-var samplingProbability: Double
+var samplingProbability: Double = 0
 ```
 
 ### `unknownFields`
@@ -38,13 +38,15 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".ProbabilitySampler"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "samplingProbability"),
+  ]
 ```
 
 ## Methods

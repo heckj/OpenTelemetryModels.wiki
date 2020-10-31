@@ -42,7 +42,7 @@ var hasResource: Bool
 A list of metrics that originate from a resource.
 
 ``` swift
-var instrumentationLibraryMetrics: [Opentelemetry_Proto_Metrics_V1_InstrumentationLibraryMetrics]
+var instrumentationLibraryMetrics: [Opentelemetry_Proto_Metrics_V1_InstrumentationLibraryMetrics] = []
 ```
 
 ### `unknownFields`
@@ -51,22 +51,19 @@ var instrumentationLibraryMetrics: [Opentelemetry_Proto_Metrics_V1_Instrumentati
 var unknownFields
 ```
 
-### `_resource`
-
-``` swift
-var _resource: Opentelemetry_Proto_Resource_V1_Resource?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".ResourceMetrics"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "resource"),
+    2: .standard(proto: "instrumentation_library_metrics"),
+  ]
 ```
 
 ## Methods

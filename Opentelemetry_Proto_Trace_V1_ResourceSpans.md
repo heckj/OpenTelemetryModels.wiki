@@ -42,7 +42,7 @@ var hasResource: Bool
 A list of InstrumentationLibrarySpans that originate from a resource.
 
 ``` swift
-var instrumentationLibrarySpans: [Opentelemetry_Proto_Trace_V1_InstrumentationLibrarySpans]
+var instrumentationLibrarySpans: [Opentelemetry_Proto_Trace_V1_InstrumentationLibrarySpans] = []
 ```
 
 ### `unknownFields`
@@ -51,22 +51,19 @@ var instrumentationLibrarySpans: [Opentelemetry_Proto_Trace_V1_InstrumentationLi
 var unknownFields
 ```
 
-### `_resource`
-
-``` swift
-var _resource: Opentelemetry_Proto_Resource_V1_Resource?
-```
-
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".ResourceSpans"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "resource"),
+    2: .standard(proto: "instrumentation_library_spans"),
+  ]
 ```
 
 ## Methods

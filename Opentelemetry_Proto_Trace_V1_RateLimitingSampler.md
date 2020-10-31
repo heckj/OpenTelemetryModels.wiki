@@ -25,7 +25,7 @@ public init()
 Rate per second.
 
 ``` swift
-var qps: Int64
+var qps: Int64 = 0
 ```
 
 ### `unknownFields`
@@ -37,13 +37,15 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".RateLimitingSampler"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "qps"),
+  ]
 ```
 
 ## Methods

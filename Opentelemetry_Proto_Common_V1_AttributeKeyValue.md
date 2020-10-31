@@ -70,7 +70,7 @@ var key: String
 type of the value.
 
 ``` swift
-var type: Opentelemetry_Proto_Common_V1_AttributeKeyValue.ValueType
+var type: Opentelemetry_Proto_Common_V1_AttributeKeyValue.ValueType = .string
 ```
 
 ### `stringValue`
@@ -82,19 +82,19 @@ var stringValue: String
 ### `intValue`
 
 ``` swift
-var intValue: Int64
+var intValue: Int64 = 0
 ```
 
 ### `doubleValue`
 
 ``` swift
-var doubleValue: Double
+var doubleValue: Double = 0
 ```
 
 ### `boolValue`
 
 ``` swift
-var boolValue: Bool
+var boolValue: Bool = false
 ```
 
 ### `unknownFields`
@@ -106,13 +106,20 @@ var unknownFields
 ### `protoMessageName`
 
 ``` swift
-let protoMessageName: String
+let protoMessageName: String = _protobuf_package + ".AttributeKeyValue"
 ```
 
 ### `_protobuf_nameMap`
 
 ``` swift
-let _protobuf_nameMap: SwiftProtobuf._NameMap
+let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .same(proto: "key"),
+    2: .same(proto: "type"),
+    3: .standard(proto: "string_value"),
+    4: .standard(proto: "int_value"),
+    5: .standard(proto: "double_value"),
+    6: .standard(proto: "bool_value"),
+  ]
 ```
 
 ## Methods

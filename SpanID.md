@@ -27,13 +27,7 @@ public init?(from data: Data)
 ### `DataSize`
 
 ``` swift
-let DataSize
-```
-
-### `rng`
-
-``` swift
-var rng
+let DataSize = 8
 ```
 
 ### `description`
